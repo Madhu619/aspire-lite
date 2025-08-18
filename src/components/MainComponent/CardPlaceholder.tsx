@@ -19,7 +19,7 @@ const CardPlaceholder: React.FC<CardPlaceholderProps> = ({
 }) => (
   <div className="flex flex-col items-end gap-4 w-full md:w-auto max-md:fixed max-md:top-[152px] max-md:left-0 max-md:w-full max-md:bg-aspireBlue">
     <div
-      className="flex items-center gap-2 mt-3 cursor-pointer select-none max-md:hidden"
+      className="flex items-center gap-2 mt-3 cursor-pointer select-none"
       onClick={() => setShowCardNumber(!showCardNumber)}
     >
       <img src={EyeIcon} alt="Show card number" className="w-5 h-5" />

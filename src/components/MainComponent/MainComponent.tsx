@@ -107,7 +107,7 @@ const MainComponent: React.FC = () => {
           </div>
         )}
         {activeTab === "company" && (
-          <div className="max-w-4x border max-md:border-none p-4 md:p-8 flex flex-col md:flex-row gap-6 md:gap-8">
+          <div className="max-w-4xl mt-4 max-md:border-none rounded-xl shadow-lg md:p-8 flex flex-col md:flex-row gap-6 md:gap-8 max-md:border-0">
             <CardCarousel
               cards={allCards}
               activeCard={activeCompanyCard}
