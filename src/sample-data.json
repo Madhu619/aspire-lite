@@ -1,0 +1,175 @@
+{
+  "cards": [
+    {
+      "cardId": 1,
+      "name": "Madhusudhana RK",
+      "number": "1234 5678 9012 3456",
+      "expiry": "12/27",
+      "type": "debit"
+    },
+    {
+      "cardId": 2,
+      "name": "Sri Samanvi",
+      "number": "9876 5432 1098 7654",
+      "expiry": "09/28",
+      "type": "debit"
+    },
+    {
+      "cardId": 3,
+      "name": "Nirmala Sony",
+      "number": "4321 8765 2109 6543",
+      "expiry": "03/29",
+      "type": "debit"
+    },
+    {
+      "cardId": 4,
+      "name": "Minchu Minugu",
+      "number": "5555 6666 7777 8888",
+      "expiry": "11/27",
+      "type": "credit"
+    },
+    {
+      "cardId": 5,
+      "name": "Guru Raj",
+      "number": "9999 0000 1111 2222",
+      "expiry": "08/28",
+      "type": "credit"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "cardId": 1,
+      "merchant": "Hamleys",
+      "date": "20 May 2020",
+      "amount": 150,
+      "type": "refund",
+      "description": "Refund on debit card",
+      "logo": "file-storage.svg",
+      "bgColor": "#009DFF1A"
+    },
+    {
+      "id": 2,
+      "cardId": 1,
+      "merchant": "Amazon",
+      "date": "21 May 2020",
+      "amount": -50,
+      "type": "debit",
+      "description": "Amazon purchase",
+      "logo": "flights.svg",
+      "bgColor": "#00D6B51A"
+    },
+    {
+      "id": 3,
+      "cardId": 1,
+      "merchant": "Starbucks",
+      "date": "22 May 2020",
+      "amount": -20,
+      "type": "debit",
+      "description": "Coffee",
+      "logo": "megaphone.svg",
+      "bgColor": "#F251951A"
+    },
+    {
+      "id": 4,
+      "cardId": 1,
+      "merchant": "Grab",
+      "date": "23 May 2020",
+      "amount": -30,
+      "type": "debit",
+      "description": "Taxi ride",
+      "logo": "file-storage.svg",
+      "bgColor": "#009DFF1A"
+    },
+
+    {
+      "id": 5,
+      "cardId": 2,
+      "merchant": "Hamleys",
+      "date": "20 May 2020",
+      "amount": -150,
+      "type": "debit",
+      "description": "Charged to debit card",
+      "logo": "flights.svg",
+      "bgColor": "#00D6B51A"
+    },
+    {
+      "id": 6,
+      "cardId": 2,
+      "merchant": "Netflix",
+      "date": "21 May 2020",
+      "amount": -20,
+      "type": "debit",
+      "description": "Subscription",
+      "logo": "megaphone.svg",
+      "bgColor": "#F251951A"
+    },
+    {
+      "id": 7,
+      "cardId": 2,
+      "merchant": "Apple",
+      "date": "22 May 2020",
+      "amount": -99,
+      "type": "debit",
+      "description": "App Store",
+      "logo": "file-storage.svg",
+      "bgColor": "#009DFF1A"
+    },
+    {
+      "id": 8,
+      "cardId": 2,
+      "merchant": "Uber",
+      "date": "23 May 2020",
+      "amount": -40,
+      "type": "debit",
+      "description": "Ride",
+      "logo": "flights.svg",
+      "bgColor": "#00D6B51A"
+    },
+
+    {
+      "id": 9,
+      "cardId": 3,
+      "merchant": "Hamleys",
+      "date": "20 May 2020",
+      "amount": -150,
+      "type": "debit",
+      "description": "Charged to debit card",
+      "logo": "megaphone.svg",
+      "bgColor": "#F251951A"
+    },
+    {
+      "id": 10,
+      "cardId": 3,
+      "merchant": "Spotify",
+      "date": "21 May 2020",
+      "amount": -10,
+      "type": "debit",
+      "description": "Music subscription",
+      "logo": "file-storage.svg",
+      "bgColor": "#009DFF1A"
+    },
+    {
+      "id": 11,
+      "cardId": 3,
+      "merchant": "McDonald's",
+      "date": "22 May 2020",
+      "amount": -15,
+      "type": "debit",
+      "description": "Lunch",
+      "logo": "flights.svg",
+      "bgColor": "#00D6B51A"
+    },
+    {
+      "id": 12,
+      "cardId": 3,
+      "merchant": "Zalora",
+      "date": "23 May 2020",
+      "amount": 60,
+      "type": "debit",
+      "description": "Cashback on shopping",
+      "logo": "megaphone.svg",
+      "bgColor": "#F251951A"
+    }
+  ]
+}
